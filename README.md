@@ -74,3 +74,4 @@ Point the graphs location setting at your folder and presets follow it; only the
 Windows is a trademark of Microsoft Corporation. HLSL, AngelScript, and PNG references belong to their respective projects. Pixel FX Designer is not affiliated with Microsoft, Unity, or Unreal Engine. Export behavior can differ across GPU drivers, so validate sprite sheets on your target build.
 
 <!-- m:36bb80f2eb -->
+
